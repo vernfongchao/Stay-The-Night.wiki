@@ -1,10 +1,11 @@
 ## MVP Feature list for Stay-The-Night
 
-### 1. New account creation, login, log out, and demo
+### 1. New account creation, login, log out, demo, host
 
  - A user can sign up to create a new account.
  - A registered user can log in to their account.
  - A registered and logged-in user can log out of their account.
+ - A registered user can be come a host
 
 ### 2. Spots
  - Logged-in users:
