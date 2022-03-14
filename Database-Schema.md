@@ -51,4 +51,17 @@
 | updated_at | datetime | not null |
 
 - `user_id` references `users` Table
-- `spot_id` references `images` Table
+- `spot_id` references `spots` Table
+
+## images
+| column name | data type | details |
+| ----------- | ----------- | -----------|
+| id | integer | not null, primary key  |
+| image | string | not null |
+| spot_id | integer | not null, foreign key|
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+- `spot_id` references `spotss` Table
+
+
