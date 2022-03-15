@@ -1,4 +1,4 @@
-# User Stories and Acceptance Criteria
+# User 
 
 ## Sign up
  - As a new user, I would like to be able to sign up and create a new account so I can host a spot
@@ -39,4 +39,48 @@
 ### View Image/Post
 
 ## View Spot/s
- - As a user I want to be able to see my spots 
+
+ - As a user I want to be able to see my spots and as well as other users spots. I want to be able to see my competition and as well as see that other users can see my spots.
+ - A non registered are able to see all posts to see if there are any spots worth renting and will be prompted to signup or login if they want to book a spot
+
+### Acceptance Criteria:
+ - When I click on my profile I should be able to see my posting on there.
+ - Logged in or out, there will be a route where I can see a listing of all spots
+
+## Edit Spot
+
+ - As a user I want to be able to update any information whether if the prices or the structure of the house has been changed
+
+### Acceptance Criteria:
+ - When I am on a spot detail page that I created There should be a ... Menu where if clicked a modal will appear and will have the "Edit" text.
+ - When clicked on the edit Text another modal will populate where a form should populate similar to the form to post.
+ - This form will already have the information filled out with the information from the spot's detail page.
+ - This form will still have the same error handling as Post.
+ - If the form has been successfully submitted all modals will close and I should see my spot details be updated dynamically without needing to refresh the page.
+
+## Delete Spot
+ - As a user I want to be able to delete my listings of spots if necessary If I no longer want it being listed or If I have sold the property.
+
+### Acceptance Criteria:
+ - When I am on a spot detail page that I created There should be a ... Menu where if clicked a modal will appear and will have the "Delete" text.
+ - When clicked a confirmation for deleting a post will appear as a modal.
+ - only then if that confirmation button is clicked the spot will be deleted and I will be routed back to my profile page and see the spot no longer being listed.
+
+# Reviews
+
+## Post Reviews
+ - As a user I want to be able to leave reviews for spots that I have booked so other users are able to see if it is worth renting or not.
+
+### Acceptance Criteria:
+ - At the bottom of the spots details page There will be a section called "Reviews: " and to the right of that there will be a button that will say "add review"
+ - When clicked a modal will appear with a form with the necessary fields to submit a review and a button at the bottom that will say "Submit Review"
+ - Form will have error handling and If the Review has been validated and submitted correctly the form will close and the review will appear in the Reviews section dynamically without needing to refresh the page.
+
+## Read Reviews
+ - As a user I want to be able to read reviews of all spots to see how my spots are being rated as well as my competition.
+
+### Acceptance Criteria:
+ - At the bottom of the spots details page There will be a section called "Reviews: "
+ - At the bottom of "Reviews:" I will be able to see all reviews of a given spot.
+
+## Edit 
