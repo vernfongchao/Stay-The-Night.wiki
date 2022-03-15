@@ -97,3 +97,44 @@
 | updated_at | datetime | not null |
 
 - `host_id` references `hosts` Table
+
+## favorite
+| column name | data type | details |
+| ----------- | ----------- | -----------|
+| id | integer | not null, primary key |
+| spot_id | integer | not null, foreign key |
+| user_id | integer | not null, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+- `spot_id` references `spots` Table
+- `user_id` references `users` Table
+
+## bookings
+| column name | data type | details |
+| ----------- | ----------- | -----------|
+| id | integer | not null, primary key |
+| spot_id | integer | not null, foreign key |
+| user_id | integer | not null, foreign key |
+| start_date | datetime | not null |
+| end_date | datetime | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+- `spot_id` references `spots` Table
+- `user_id` references `users` Table
+
+## amenities
+| column name | data type | details |
+| ----------- | ----------- | -----------|
+| id | integer | not null, primary key  |
+| spot _id | integer | not null |
+| parking | boolean | not null |
+| kitchen | boolean | not null |
+| patio | boolean | not null |
+| pool | boolean | not null |
+| hot_tub | boolean | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+- `spot_id` references `spots` Table
