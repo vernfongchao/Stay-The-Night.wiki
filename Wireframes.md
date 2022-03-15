@@ -7,7 +7,7 @@
 
 # Spot Detail's Page
 
-![image](https://user-images.githubusercontent.com/91238232/158301181-e551403c-501e-4b54-9298-295ddac7204e.png)
+![image](https://user-images.githubusercontent.com/91238232/158301299-9ad80222-4bbc-4e3e-af7a-ea1eb39ee680.png)
 ![image](https://user-images.githubusercontent.com/91238232/158301207-8175bcef-3cc6-4011-a67e-28fcfedcffb6.png)
 
 # My Listings Page
