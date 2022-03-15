@@ -62,6 +62,38 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-- `spot_id` references `spotss` Table
+- `spot_id` references `spots` Table
 
+## hosts
 
+| column name | data type | details |
+| ----------- | ----------- | -----------|
+| id | integer | not null, primary key  |
+| user_id | integer | not null, foreign key|
+| bio | string | not null |
+| city | string | not null |
+| state | string | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+- `user_id` references `users` Table
+
+## spots
+| column name | data type | details |
+| ----------- | ----------- | -----------|
+| id | integer | not null, primary key  |
+| host _id | integer | not null |
+| address | string | not null |
+| city | string | not null |
+| state | string | not null |
+| country | string | not null |
+| name | string | not null |
+| price | decimal | not null |
+| description | string | not null |
+| guest | integer | not null |
+| bedrooms | integer | not null |
+| bathrooms | integer | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+- `host_id` references `hosts` Table
