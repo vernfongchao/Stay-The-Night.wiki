@@ -83,4 +83,22 @@
  - At the bottom of the spots details page There will be a section called "Reviews: "
  - At the bottom of "Reviews:" I will be able to see all reviews of a given spot.
 
-## Edit 
+## Edit Reviews
+ - As a user I want to be able to edit my reviews incase I wanted certain information to be changed or If my current review is not longer how I feel about it.
+
+### Acceptance Criteria:
+ - At the bottom of the spots details page There will be a section called "Reviews:" where reviews will be populated
+ - If the review is mine then to the right of the text "review" there will be a ... menu where when clicked a modal will appear that will contain the text "Edit Review"
+ - Once clicked a modal will appear that will have a review form already populated with its current information.
+ - This form will have the same error handling and will have a button that will say Submit Edit"
+ - once validated all modals will close and I will see my review updated with the new information dynamically without needing to refresh the page.
+
+## Remove Reviews
+ - As a user I want to be able to remove my reviews If I feel that it is no longer necessary or I dont want to have my reviews shown.
+
+### Acceptance Criteria:
+ - At the bottom of the spots details page There will be a section called "Reviews:" where reviews will be populated
+ - If the review is mine then to the right of the text "review" there will be a ... menu where when clicked a modal will appear that will contain the text "Delete Review"
+ - Once clicked a nested modal will appear confirming if I really want to delete this review.
+ - Once confirmed all modals will close and the review should be removed dynamically without needing to refresh the page.
+
