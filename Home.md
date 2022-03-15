@@ -16,6 +16,10 @@ List of user stories for each MVP
 
 Schema of how our PostgreSQL database will be set up
 
+## [API Documentation](https://github.com/vernfongchao/Stay-The-Night/wiki/API-Documentation)
+
+API routes that will be used by our backend server
+
 ## [Wireframes](https://github.com/vernfongchao/Stay-The-Night/wiki/Wireframes)
 
 Barebones structure of Stay-The-Night
