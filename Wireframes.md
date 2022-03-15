@@ -1,16 +1,16 @@
 # Landing Page
-![image](https://user-images.githubusercontent.com/91238232/158297665-e65d6b83-f0d3-432f-85f9-0a9a80c253f0.png)
+![image](https://user-images.githubusercontent.com/91238232/158301064-2082ef71-e086-4d8c-99f9-d7ff9f89311d.png)
 
 # Spots Listing Page
 
-![image](https://user-images.githubusercontent.com/91238232/158297699-792491a2-0371-41db-b020-9b7a475613aa.png)
+![image](https://user-images.githubusercontent.com/91238232/158301164-f625d196-a5c4-4241-b74c-9f3356652d41.png)
 
 # Spot Detail's Page
 
-![image](https://user-images.githubusercontent.com/91238232/158297748-3fc89f18-49a3-4a45-b1eb-d3a462b18dd0.png)
-![image](https://user-images.githubusercontent.com/91238232/158297727-0b1fce46-2da5-4902-b5dc-357ab617136f.png)
+![image](https://user-images.githubusercontent.com/91238232/158301181-e551403c-501e-4b54-9298-295ddac7204e.png)
+![image](https://user-images.githubusercontent.com/91238232/158301207-8175bcef-3cc6-4011-a67e-28fcfedcffb6.png)
 
 # My Listings Page
 
-![image](https://user-images.githubusercontent.com/91238232/158297770-a9490609-98aa-427c-82fb-98461aeeeb0f.png)
+![image](https://user-images.githubusercontent.com/91238232/158301227-4c953408-a135-4ef4-8e21-8f2bd830afa1.png)
 
