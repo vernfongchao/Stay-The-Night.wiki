@@ -16,14 +16,7 @@ List of user stories for each MVP
 
 Schema of how our PostgreSQL database will be set up
 
-## [API Documentation](https://github.com/vernfongchao/Stay-The-Night/wiki/API-Documentation)
+## [Wireframes](https://github.com/vernfongchao/Stay-The-Night/wiki/Wireframes)
 
-API routes that will be used by our backend server
+Barebones structure of Stay-The-Night
 
-## [Frontend Routes](https://github.com/vernfongchao/Stay-The-Night/wiki/Frontend-Routes)
-
-Frontend Routes that the client can access while interacting with Petsagram app
-
-## [Redux State Shape](https://github.com/vernfongchao/Stay-The-Night/wiki/Redux-State-Shape)
-
-Redux state shape for our react frontend
