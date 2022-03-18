@@ -6,7 +6,7 @@
 ### Acceptance Criteria:
  - When I open the app, I am greeted by a splash page where in the navbar I can sign up as a user
  - In the nav bar there will be profile icon where if clicked It will open a drop down menu containing the text "Sign up".
- - After clicking on sign up I will be present with a sign up form where a form will be present for me to fill out.
+ - After clicking on sign up I will be present with a sign up modal where a form will be present for me to fill out.
  - There will be custom error handling and as well as a button at the bottom of the form saying "Sign Up" where if the credentials are correct, I will be successfully logged in with that credentials.
 
 ## Log in
@@ -15,7 +15,7 @@
 ### Acceptance Criteria:
  - When I open the app, I am greeted by a landing page where in the navbar I can login as a user
  - In the nav bar there will be profile icon where if clicked It will open a drop down menu containing the text "Login".
- - After clicking on "Login" I will be present with a login form where a form will be present for me to fill out.
+ - After clicking on "Login" I will be present with a login modal where a form will be present for me to fill out.
  - There will be custom error handling and as well as a button at the bottom of the form saying "Login" where if the credentials are correct, I will be successfully logged in with that credentials.
 
 ## Log Out
