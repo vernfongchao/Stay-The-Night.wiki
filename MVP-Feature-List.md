@@ -15,7 +15,6 @@
    - can delete their spot
  - Logged-out users:
    - can view hosted spots
-
 ### 3. Reviews
  - Logged-in users:
    - can create a new review on a spot
@@ -25,5 +24,25 @@
  - Logged-out users:
    - can read reviews
 
-### 4. Search-Bar
- - Everyone can search for a spot
+## Stretch Goals
+
+### 2. Spots
+ - Only users who have chosen to become a Host and host a spot
+
+### 4. Bookings
+ - Logged-in users:
+   - can create a book a spot
+   - can view their bookings on their profile
+   - can edit their books
+   - can remove a booking only if the booking date has not arrived
+
+### 5. Favorites
+ - Logged-in users:
+   - can favorite a spot
+   - can view their favorited spot in their profile
+   - can unfavorite a spot and will be removed from their favorited spots list in their profile
+
+### 6. Search Bar
+ - Any User:
+   - can search for a spot by city, state, country
+ 
