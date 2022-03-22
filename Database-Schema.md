@@ -66,7 +66,7 @@
 
 - `spot_id` references `spots` Table
 
-## Refractoring during stretch goals
+# Stretch Goals Tables
 
 ## hosts
 
