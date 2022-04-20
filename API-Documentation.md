@@ -23,7 +23,6 @@ This web app uses the following API routes to dynamically update the page to cre
    - Updates a review from our database to a record on the table reviews
  - DELETE "/:id"
    - Delete a record off of our database from the table reviews
-# Stretch Goals
 
 ## Bookings
 
