@@ -8,14 +8,18 @@
  - A registered user can be come a host
 
 ### 2. Spots
- - Logged-in users:
+
+ - Only users who have chosen to become a Host and host a spot
+ - Logged-in hosts:
    - can create a new spot they want to host
    - can view their spots
    - can edit their spots
    - can delete their spot
  - Logged-out users:
    - can view hosted spots
+
 ### 3. Reviews
+
  - Logged-in users:
    - can create a new review on a spot
    - can edit their reviews
@@ -24,12 +28,8 @@
  - Logged-out users:
    - can read reviews
 
-## Stretch Goals
-
-### 2. Spots
- - Only users who have chosen to become a Host and host a spot
-
 ### 4. Bookings
+
  - Logged-in users:
    - can create a book a spot
    - can view their bookings on their profile
@@ -37,11 +37,14 @@
    - can remove a booking only if the booking date has not arrived
 
 ### 5. Favorites
+
  - Logged-in users:
    - can favorite a spot
    - can view their favorited spot in their profile
    - can unfavorite a spot and will be removed from their favorited spots list in their profile
 
+
+## Stretch Goals
 ### 6. Search Bar
  - Any User:
    - can search for a spot by city, state, country
