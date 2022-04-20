@@ -9,7 +9,7 @@
 
 ### 2. Spots
 
- - Only users who have chosen to become a Host and host a spot
+ - Only users who have chosen to become a Host can host a spot
  - Logged-in hosts:
    - can create a new spot they want to host
    - can view their spots
