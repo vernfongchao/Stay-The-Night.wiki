@@ -1,6 +1,3 @@
-![image](https://user-images.githubusercontent.com/91238232/158277517-f42ebaeb-ca68-4e26-bb5a-dd5022de0529.png)
-
-## Stretch Goals
 
 ![image](https://user-images.githubusercontent.com/91238232/158281680-1def8ad1-cdfc-470d-8e9e-c8ec6557b8b8.png)
 
@@ -20,53 +17,6 @@
 
 - Index on `email, unique: true`
 - Index on `username, unique: true`
-
-## spots
-| column name | data type | details |
-| ----------- | ----------- | -----------|
-| id | integer | not null, primary key  |
-| user _id | integer | not null |
-| address | string | not null |
-| city | string | not null |
-| state | string | not null |
-| country | string | not null |
-| name | string | not null |
-| price | decimal | not null |
-| description | string | not null |
-| guest | integer | not null |
-| bedrooms | integer | not null |
-| bathrooms | integer | not null |
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
-
-- `user_id` references `users` Table
-
-## reviews
-| column name | data type | details |
-| ----------- | ----------- | -----------|
-| id | integer | not null, primary key  |
-| user_id | integer | not null, foreign key  |
-| spot_id | integer | not null, foreign key  |
-| ratings | integer | not null |
-| reviews | string | not null |
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
-
-- `user_id` references `users` Table
-- `spot_id` references `spots` Table
-
-## images
-| column name | data type | details |
-| ----------- | ----------- | -----------|
-| id | integer | not null, primary key  |
-| image | string | not null |
-| spot_id | integer | not null, foreign key|
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
-
-- `spot_id` references `spots` Table
-
-# Stretch Goals Tables
 
 ## hosts
 
@@ -101,6 +51,31 @@
 | updated_at | datetime | not null |
 
 - `host_id` references `hosts` Table
+
+## reviews
+| column name | data type | details |
+| ----------- | ----------- | -----------|
+| id | integer | not null, primary key  |
+| user_id | integer | not null, foreign key  |
+| spot_id | integer | not null, foreign key  |
+| ratings | integer | not null |
+| reviews | string | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+- `user_id` references `users` Table
+- `spot_id` references `spots` Table
+
+## images
+| column name | data type | details |
+| ----------- | ----------- | -----------|
+| id | integer | not null, primary key  |
+| image | string | not null |
+| spot_id | integer | not null, foreign key|
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+- `spot_id` references `spots` Table
 
 ## favorite
 | column name | data type | details |
