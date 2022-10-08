@@ -18,7 +18,7 @@ Schema of how our PostgreSQL database will be set up
 
 ## [API Documentation](https://github.com/vernfongchao/Stay-The-Night/wiki/API-Documentation)
 
-API routes that will be used by our backend server
+API routes that will be used by our frontend server
 
 ## [Wireframes](https://github.com/vernfongchao/Stay-The-Night/wiki/Wireframes)
 
